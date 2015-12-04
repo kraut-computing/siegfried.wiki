@@ -1,4 +1,4 @@
-Emerge ist das package system von Gentoo und gleichzeitig einer der größten Vorteile von Gentoo.
+Emerge ist das package system von Gentoo und gleichzeitig einer der größten Vorteile von Gentoo.  
 Allerdings gibt es einige Dinge die man beachten sollte. Deshalb haben wir diese Seite um eine Übersicht zu schaffen.
 
 ## USE-Flags
