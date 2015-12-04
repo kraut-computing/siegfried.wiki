@@ -31,7 +31,7 @@ Testen kann man es mit:
 Um es immer beim booten einzurichten muss man es zum default runlevel hinzufügen
 `rc-update add net.ib0 default`
 
-## Probleme
+# Probleme
 
 Wir hatten das hier beschrieben
 [Problem](http://www.open-mpi.org/faq/?category=openfabrics#ib-locked-pages)
