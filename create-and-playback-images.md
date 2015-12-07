@@ -31,7 +31,7 @@
   mkdir /mnt/host
   mount /dev/md126 /mnt/host
   ```
-5. Edit node specific files: hostname and ip's
+5. Edit node specific files: hostname and [ip's](../IPs)
  ```
   vi /mnt/host/etc/conf.d/hostnames
   vi /etc/conf.d/net
