@@ -1,8 +1,7 @@
 # Installation
 
-
 ## ofed
-installieren mit folgenden USE-Flags: `ofed_drivers_mlx5 perftest diags
+installieren mit folgenden USE-Flags: `mlx5 perftest diags
 
 ## kernel
 
@@ -18,8 +17,7 @@ diese Module muessen beim start geladen werden:
 - ib_uverbs
 - ib_ipoib
 
-Feste IP-Adressen
------------------
+## Feste IP-Adressen
 
 Es ist hilfreich feste ip Adressen zu vergeben Dazu im Ordner
 `/etc/init.d` einen symbolischen Link anlegen der auf `net.lo` zeigt  
@@ -30,6 +28,12 @@ Testen kann man es mit:
 `/etc/init.d/net.ib0 start`  
 Um es immer beim booten einzurichten muss man es zum default runlevel hinzufügen
 `rc-update add net.ib0 default`
+
+## nodeDescription
+der name der nodes in z.B. ibnetdiscover wird in der Datei  
+`/sys/class/infiniband/mlx5_0/node_desc`  
+dieser wird z.B. mit diesem Befehl gesetzt  
+``echo -n `hostname` HCA-1> /sys/class/infiniband/mlx5_0/node_desc``
 
 # Probleme
 
