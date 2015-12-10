@@ -1,7 +1,7 @@
 # Installation
 
 ## ofed
-installieren mit folgenden USE-Flags: `mlx5 perftest diags
+installieren mit folgenden USE-Flags: mlx5 perftest diags
 
 ## kernel
 
