@@ -13,10 +13,10 @@ Also see [gentoo wiki](https://wiki.gentoo.org/wiki/Binary_package_guide#Creatin
 
 ## Setup Client
 * mount binaries 
- * '/etc/fstab` : `robert:/usr/portage/packages      /usr/portage/packages    nfs    defaults    0 0`
- * 'mount /usr/portage/packages/`
+ * `/etc/fstab` : `robert:/usr/portage/packages      /usr/portage/packages    nfs    defaults    0 0`
+ * `mount /usr/portage/packages/`
 * edit `/etc/portage/make.conf`
- * EMERGE_DEFAULT_OPTS="--usepkgonly  --rebuilt-binaries"
+ * `EMERGE_DEFAULT_OPTS="--usepkgonly  --rebuilt-binaries"`
 
 ## Usage
 ### Install package
