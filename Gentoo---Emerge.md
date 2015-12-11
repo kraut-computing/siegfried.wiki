@@ -11,6 +11,6 @@ Globale USE FLAGS `/etc/portage/make.conf` die für alle Pakete genutzt werden
 Die aktuelle Konfiguration kann mit `emerge --info` überprüft werden. Flags für ein Paket mit `emerge -pv package`
 
 Lokale USE FLAGS `cat /etc/portage/package.use` die nur für bestimmte Pakete genutzt werden.
-Diese können als File oder Ordner in dem eine Datei pro Paket ist angelegt werden.
+Diese können als File oder Ordner in dem eine Datei pro Paket ist angelegt werden.  
 **Wir benutzen ein File**
 
