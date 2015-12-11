@@ -6,10 +6,10 @@ Also see [gentoo wiki](https://wiki.gentoo.org/wiki/Binary_package_guide#Creatin
 ## Setup Server node
 * edit `/etc/portage/make.conf` to build binaries
  * `FEATURES="buildpkg"`
-* export binaries via *NFS*
- * `/etc/exports` : `/usr/portage/packages <clients>(ro,no_subtree_check,root_squash)
- * `/etc/init.d/NFS restart`
- * add NFS to runlevel
+* export binaries via *NFS*  
+  * `/etc/exports` : `/usr/portage/packages <clients>(ro,no_subtree_check,root_squash)`  
+  * `/etc/init.d/NFS restart`  
+  * add NFS to runlevel
 
 ## Setup Client
 * mount binaries 
