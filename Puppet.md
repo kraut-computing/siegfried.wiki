@@ -21,6 +21,18 @@ These packages are **external**:
 
 To install an external module on _puppet master node_: `puppet module install <MODULE NAME>`
 
+### Write a own module
+see also [Quick Start Guide](http://docs.puppetlabs.com/puppet/4.3/reference/quick_start_helloworld.html)
+
+Each module has manifests `.../modules/<MODULE_NAME>/manifets/`. the default manifest is `init.pp` but you can add more (`<className>.pp`).
+Every manifest in a module contains a single class. The file name and the class name matches:
+* `init.pp`: a special case that contains a class named after the module
+* `<className>.pp`: a class called `<MODULE_NAME>::<className>`
+
 
 
 **Note:** Puppet also creates another module directory: /opt/puppetlabs/puppet/modules. Don’t modify or add anything in this directory, including modules of your own.
+
+## important commands
+* `puppet parser validate <MANIFEST>` ensure that there are no errors in the manifest
+* `puppet agent -t` trigger a Puppet run 
