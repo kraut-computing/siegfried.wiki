@@ -42,5 +42,5 @@ Every manifest in a module contains a single class. The file name and the class 
 **Note:** Puppet also creates another module directory: /opt/puppetlabs/puppet/modules. Don’t modify or add anything in this directory, including modules of your own.
 
 ## important commands
-* `puppet parser validate <MANIFEST>` ensure that there are no errors in the manifest (no massage is good)
+* `puppet parser validate <MANIFEST>` ensure that there are no syntax errors in the manifest (no massage is good)
 * `puppet agent -t` trigger a Puppet run 
