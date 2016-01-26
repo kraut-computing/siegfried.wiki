@@ -31,6 +31,9 @@ The modules are located at `/etc/puppetlabs/code/environments/production/modules
 
 To execute a _module_ you have to add it in the _main manifests_ (`.../manifests/`) `class { '<class_name>' : <Parameters>}` or `include <class_name>`
 
+**Note:** Puppet also creates another module directory: /opt/puppetlabs/puppet/modules. Don’t modify or add anything in this directory, including modules of your own.
+
+### External Modules
 These packages are **external**:
 * [Whatboc-**portage**](https://github.com/whatbox/PortageGT)
 * [puppetlabs-**ntp**](https://forge.puppetlabs.com/puppetlabs/ntp/readme)
@@ -39,22 +42,21 @@ These packages are **external**:
 
 To install an external module on _puppet master node_: `puppet module install <MODULE NAME>`
 
-
-### Write a own module
+### Own Modules
 see also [Quick Start Guide](http://docs.puppetlabs.com/puppet/4.3/reference/quick_start_helloworld.html),
 [Module Fundamentals](http://docs.puppetlabs.com/puppet/3.8/reference/modules_fundamentals.html) and
 [Beginner's Guide to Modules](http://docs.puppetlabs.com/guides/module_guides/bgtm.html)
 
-Each module has manifests `.../modules/<MODULE_NAME>/manifets/`. the default manifest is `init.pp` but you can add more (`<className>.pp`).
+Each module has a manifests `.../modules/<MODULE_NAME>/manifets/`. the default manifest is `init.pp` but you can add more (`<className>.pp`).
 Every manifest in a module contains a single class. The file name and the class name matches:
 * `init.pp`: a special case that contains a class named after the module
 * `<className>.pp`: a class called `<MODULE_NAME>::<className>`
 
+This modules created by our self:
+* **accounts**: manage user accounts and groups 
 
 
-**Note:** Puppet also creates another module directory: /opt/puppetlabs/puppet/modules. Don’t modify or add anything in this directory, including modules of your own.
-
-## important commands
+## Important commands
 * `puppet parser validate <MANIFEST>` ensure that there are no syntax errors in the manifest (no massage is good)
 * `puppet agent -t` trigger a Puppet run 
 * `puppet resource <class> <instance>` show the puppet code to ensure the current state of a _instance_ from _class_ (e.g. `puppet resource user root`)
