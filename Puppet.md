@@ -1,8 +1,15 @@
-insatalation und einrichten TODO
+# 
+The following things are managed via _Puppet_:
+* [Packages](Package-Management-and-synchronisation)
+
+
+# insatalation und einrichten TODO
+**TODOD**
 
 * pupetmaster starten: `/etc/init.d/puppetmaster start` und beim boot starten `rc-update add puppetmaster default` auf dem _master node_
 * auf allen nodes puppet agent starten: `/etc/init.d/puppet start` und beim boot laden `rc-update add puppet default`
 
+# Information about puppet
 ## Übersicht
 Der puppet _haupt configuartions ortner_ liegt unter `/etc/puppetlabs/`.
 
