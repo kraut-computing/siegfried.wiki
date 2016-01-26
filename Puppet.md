@@ -3,7 +3,7 @@ The following things are managed via _Puppet_:
 * [Packages](Package-Management-and-synchronisation): `10_packages.pp`
 * Users/Groups: `90_users.pp` 
 * Services/Deamons: `30_users.pp`
-* Masage of the Day: the notice that appear when uses look in
+* Masage of the Day: the notice that appear when uses look in `99_misc.pp`
 
 
 # insatalation und einrichten TODO
