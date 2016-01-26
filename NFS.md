@@ -23,4 +23,4 @@ http://wiki.gentoo.org/wiki/NFSv4
 * z.B. `luna:/home              /home           nfs             rw,_netdev,auto 0 0` (damit das funktioniert muss luna in `/etc/hosts` eingetragen sein)
 * für Details siehe Webseite
 * nfsmount starten `/etc/init.d/nfsclient start`
-* auch beim neustart `rc-update add nfsmount default`
+* auch beim neustart `rc-update add nfsclient default`
