@@ -1,6 +1,8 @@
 # 
 The following things are managed via _Puppet_:
-* [Packages](Package-Management-and-synchronisation)
+* [Packages](Package-Management-and-synchronisation): `10_packages.pp`
+* Users/Groups: `90_users.pp` 
+* Services/Deamons: `30_users.pp`
 
 
 # insatalation und einrichten TODO
