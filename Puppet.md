@@ -48,3 +48,4 @@ Every manifest in a module contains a single class. The file name and the class 
 ## important commands
 * `puppet parser validate <MANIFEST>` ensure that there are no syntax errors in the manifest (no massage is good)
 * `puppet agent -t` trigger a Puppet run 
+* `puppet resource <class> <instance>` show the puppet code to ensure the current state of a _instance_ from _class_ (e.g. `puppet resource user root`)
