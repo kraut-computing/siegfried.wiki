@@ -19,15 +19,17 @@ Also see [gentoo wiki](https://wiki.gentoo.org/wiki/Binary_package_guide#Creatin
  * `EMERGE_DEFAULT_OPTS="--usepkgonly  --rebuilt-binaries"`
 
 ## Usage
-### Install package
-* Test building package: `emerge -p <package name>`
-* build package on *robert*: `emerge -a <package name>`
-* install on other nodes: `emerge -a <package name>`
-### Update
-* TODO
-### uninsatall
-* on all nodes: `emerge --unmerge <package name>`
-### clean old packages
-* on one node: `emaint binhost`
+We use [Puppet](Puppet) to manage the packages on the system.
 
+**All settings are in `<PUPPET_CONFIG_DIR>/manifests/10_packages.pp`**
 
+Add a line to the setupfile to install or uninstall packages
+`package { "<package id>[:slot]":
+    ensure  => <latest/version/absent>,
+    [package_settings => {
+        use    => "<useflags>",
+    }]
+}`
+for use flages on dependencies remove the `ensure` line.
+
+also see [project homepage](https://github.com/whatbox/PortageGT)
