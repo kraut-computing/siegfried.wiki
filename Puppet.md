@@ -24,6 +24,7 @@ To execute a _module_ you have to add it in the _main manifests_ (`.../manifests
 
 These packages are **external**:
 * [Whatboc-**portage**](https://github.com/whatbox/PortageGT)
+* [puppetlabs-**ntp**](https://forge.puppetlabs.com/puppetlabs/ntp/readme)
 
 **Don't make any changes to them!** They are managed from a _main manifest_.
 
