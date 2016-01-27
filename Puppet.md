@@ -1,7 +1,7 @@
 # 
 The following things are managed via _Puppet_:
 * [Packages](Package-Management-and-synchronisation): `10_packages.pp`
-* Users/Groups: `90_users.pp` 
+* Users/Groups (inc. sudoers): `90_users.pp` 
 * Services/Deamons: `30_users.pp`
 * Masage of the Day: the notice that appear when uses look in `99_misc.pp`
 
@@ -38,6 +38,7 @@ To execute a _module_ you have to add it in the _main manifests_ (`.../manifests
 These packages are **external**:
 * [Whatboc-**portage**](https://github.com/whatbox/PortageGT)
 * [puppetlabs-**ntp**](https://forge.puppetlabs.com/puppetlabs/ntp/readme)
+* [saz-**sudo**](https://forge.puppetlabs.com/saz/sudo)
 
 **Don't make any changes to them!** They are managed from a _main manifest_.
 
