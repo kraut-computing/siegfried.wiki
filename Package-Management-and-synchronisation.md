@@ -19,6 +19,8 @@ Also see [gentoo wiki](https://wiki.gentoo.org/wiki/Binary_package_guide#Creatin
  * `EMERGE_DEFAULT_OPTS="--usepkgonly  --rebuilt-binaries"`
 
 ## Usage
+**TODO:** vorher testen, ...
+
 We use [Puppet](Puppet) to manage the packages on the system.
 
 **All settings are in `<PUPPET_CONFIG_DIR>/manifests/10_packages.pp`**
